@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.home {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER FIXED */
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  z-index: 1000;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.gov-logo {
+  height: 55px;
+}
+
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-logo {
+  height: 40px;
+}
+
+.header-center h2 {
+  color: #0a74da;
+}
+
+/* HERO */
+.hero {
+  flex: 1;
+  margin-top: 80px;   /* Space for fixed header */
+  margin-bottom: 60px; /* Space for fixed footer */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(90deg, #0a74da, #00b4db);
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.hero-buttons button {
+  padding: 12px 22px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* BUTTON COLORS */
+.patient-btn {
+  background-color: white;
+  color: #0a74da;
+}
+
+.doctor-btn {
+  background-color: #004aad;
+  color: white;
+}
+
+.admin-btn {
+  background-color: #001f4d;
+  color: white;
+}
+
+/* FOOTER FIXED */
+.footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 60px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.08);
+}
